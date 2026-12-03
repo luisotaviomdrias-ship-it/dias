@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#02040b">
+  <title>Família Dias — Feliz Natal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <header><h1>FAMÍLIA DIAS</h1></header>
+  <section id="message">
+    <p>Que a magia do Natal ilumine nossos caminhos e que nunca faltem amor, união e felicidade em nossa família.</p>
+    <span>Feliz Natal — Família Dias</span>
+  </section>
+  <nav class="controls">
+    <button id="restart" type="button">↻ Reiniciar</button>
+    <button id="sound" type="button" aria-pressed="false">♪ Som: desligado</button>
+  </nav>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
